@@ -69,7 +69,7 @@ export default function VipCardWithModal() {
               transition={{ duration: 0.3 }}
               className="w-full fx max-w-lg rounded-2xl bg-white dark:bg-neutral-900 shadow-2xl p-8 space-y-6"
             >
-              {/* Editable Text */}
+              {/* Edi table Text */}
               <h2 className="text-3xl text-center font-bold">$700</h2>
               <p className="text-center text-lg px-4">
                 You will be required to pay this amount to activate your VIP
